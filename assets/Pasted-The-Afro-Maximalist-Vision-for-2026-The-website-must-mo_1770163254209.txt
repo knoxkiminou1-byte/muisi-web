@@ -1,0 +1,116 @@
+The Afro Maximalist Vision for 2026
+The website must move beyond the quiet luxury of the past decade. In 2026 , the elite artistic presence is defined by Dopamine Luxury. This is a high energy and hyper saturated aesthetic that uses color to communicate confidence and ancestral joy . For a Cultural Caretaker like Muisi kongo Malonga , the design should feel like a psychedelic journey through the Kongo Kingdom filtered through modern technical sovereignty .
+
+The Master Color Palette for Digital Dominance
+The color identity is disciplined yet vibrant. It moves away from sterile whites to embrace earthy foundations and glowing jewel tones .
+
+Kuba Royal Blue (Hex code 0e6dce): This represents royalty and the geometric heritage of Kuba cloth. Use this for main interactive sections plus high impact backgrounds .
+
+Trendy Orange (Hex code F38218): This symbolizes creativity and the energy of her Little Nairobi roots in East Palo Alto. It should be used for call to action buttons and highlights .
+
+Chocolate Cosmos (Hex code 561217): This deep red brown provides a grounded and mature foundation for long form text and editorial sections .
+
+Emerald Heritage (Hex code 2C6E63): This evokes growth plus the lush landscapes of the Congo Basin. It serves as a sophisticated secondary accent for heritage sections .
+
+Nuclear Yellow (Hex code F8B735): Use this for micro accents plus small icons to represent prosperity and community warmth .
+
+Obsidian Stone (Hex code 3C3F40): This ashy gray depth is used for foundational contrast and readability on OLED screens .
+
+The Replit Agent Master Strategy
+To begin , log into Replit and select the App tab to use the full stack capabilities . Copy the massive block of instructions below and paste it into the Replit Agent to build the foundations.
+
+The Architectural Super Prompt
+" Create a multipaged elite artist website for Muisi kongo Malonga using Vite plus React plus Tailwind CSS. The design must follow an Afro Maximalist aesthetic featuring hyper saturated colors and tactile textures. Use React Router for seamless transitions. Implement Framer Motion for kinetic typography and GLSL displacement shaders.
+
+Navigation must include Home , Heritage , Projects , Archive , and Booking. Use a Bento Grid for the Projects page and a glassmorphic sidebar for the Heritage timeline .
+
+Visual Specs: Colors: Kuba Royal Blue (0e6dce) , Trendy Orange (F38218) , Chocolate Cosmos (561217) , Emerald Heritage (2C6E63) , Nuclear Yellow (F8B735) , and Obsidian Stone (3C3F40). Typography: Import Fraunces for headings (maximalist serif) and Geist or Inter for body copy (precision sans serif) . Motifs: Apply a subtle raffia weave texture to backgrounds that reacts to user scrolls.
+
+Search Engine Requirements: Add meta tags to every page. Implement a JSON LD script for Person and Artist schema . Performance targets: Largest Contentful Paint under 1.2 seconds and Interaction to Next Paint under 100 milliseconds . "
+
+Detailed Page Architecture and Grant Ready Copy
+Each page is designed to meet the rigorous standards of major foundations like the California Arts Council and the Alliance for California Traditional Arts .
+
+1. The Home Sanctuary ( The First Impression )
+The hero section must achieve a Speed Index under 1.5 seconds to signal technical authority.
+
+Visual: A full screen AVIF background video of a performance at the Malonga Casquelourd Center for the Arts .
+
+Headline: " Transmit the Sacred. Translate the Ancient. "
+
+Copy: " A living archive of the Kongo Kingdom descendants. Anchoring new work in the healing power of traditional Congolese culture . "
+
+Interactive: A dynamic cursor that transforms into a Play icon when hovering over the hero video .
+
+2. The Heritage Page ( The Elite Narrative )
+This section establishes her thirty year lineage for grant reviewers and scholars .
+
+The Lineage Block: " Continuing the pioneering cultural preservation work started in 1977 by Ta Malonga Casquelourd and Dr. Faye McNair Knox . "
+
+The Scholar Block: " Stanford University Guest Lecturer and foremost keeper of Congolese dance traditions in the United States . "
+
+The Mission Quote: " I am a dancemaker who aims to transmit the sacred and translate the ancient while creating works anchored in tradition . "
+
+3. The Projects Bento Grid ( The Impact Evidence )
+Use an asymmetric grid to showcase her multidisciplinary commissions .
+
+Kimpa Vita Section: A Chocolate Cosmos module. Description : " A Solo ChoreOpera merging the cadence of African American spirituals with traditional Congolese song plus percussion . "
+
+BottleTree Culture Section: An Emerald Heritage module. Description : " Reanimating African cultural arts as a healer plus change agent in East Palo Alto . "
+
+The Kizingu Project: A Nuclear Yellow module. Description : " Monthly Congolese dance workshops for children of African descent to prepare the next generation of tradition bearers . "
+
+4. The Grant Prospectus ( The Funders Portal )
+This page should be a minimalist sanctuary for donors and project managers .
+
+The Archive: A list of previous fellowships including the 2022 Dance USA Fellowship plus the 2017 Creative Work Fund Award .
+
+The Statistics: Highlight her role as an EmPOWERED to Serve Ambassador for the American Heart Association reaching thousands in the African American community .
+
+5. The Concierge Section ( The Elite Booking )
+Navigation should feel like a luxury hotel lobby concierge with zero friction.
+
+Services: Offering artistic consulting , group instruction , lecture demonstrations , plus bespoke choreography .
+
+Interface: Use a glassmorphic contact form with an optimized INP score to ensure immediate feedback .
+
+Strategic SEO and Schema Implementation
+For maximum visibility in 2026 , the Agent must include this structured data in the site header .
+
+Meta Title: Muisi kongo Malonga | Foremost Keeper of Congolese Dance Traditions Meta Description: Explore the visionary work of Muisi kongo Malonga. Cultural Caretaker , Artist , and Stanford Guest Lecturer. Rooted in social justice and the healing power of African arts.
+
+JSON LD Schema Block:
+
+JSON
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Muisi kongo Malonga",
+  "jobTitle": "Cultural Caretaker and Artist",
+  "affiliation": {
+    "@type": "Organization",
+    "name": "Fua Dia Congo"
+  },
+  "description": "One of the foremost keepers of Congolese dance traditions in the United States.",
+  "sameAs": [
+    "https://www.muisikongo.com",
+    "https://www.danceusa.org/muisi-kongo-malonga-dance-usa-artist-fellow"
+  ]
+}
+Kinetic Soul and Atmospheric Engineering
+True perfection in 2026 is kinetic and intentional .
+
+Displacement Shaders: Use GLSL to warp image pixels into liquid motion when the user navigates between projects .
+
+Variable Fonts: Utilize variable Fraunces to shift font weight dynamically during scrolling for an " exaggerated hierarchy " .
+
+Texture Maxxing: Stack digital textures of raffia palm weaves plus aged leather that react to mouse movements .
+
+Performance Guardrails for Excellence
+For an ultra luxury brand , speed is survival .
+
+Asset Delivery: Use Edge Computing plus global CDNs to serve content from the server closest to the user.
+
+Asset Type: All imagery must be exported in AVIF format for 50 percent better compression without quality loss .
+
+Stability: Achieve a Cumulative Layout Shift of zero by defining explicit aspect ratios for every video and image .
